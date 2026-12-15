@@ -1,0 +1,4 @@
+interface:
+  display_name: "微信读书品牌周讯"
+  short_description: "网页版后台收集标题链接；需Python、浏览器及首次扫码，免电脑微信读书客户端；Windows待实测"
+  default_prompt: "使用 $wechat-brand-weekly-weread，按我指定的范围后台收集近七天文章标题与链接，仅保留标题包含完整项目名的结果并剔除明显广告，不逐篇审核正文，记录整体收集结束时间及耗时；启动受阻和需要登录分别提示。"

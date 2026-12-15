@@ -1,0 +1,4 @@
+interface:
+  display_name: "品牌周讯 · 本地整理"
+  short_description: "按完整项目名自动归类已有文章，合并多表、过滤广告与重复链接，导出双列周讯"
+  default_prompt: "使用 $brand-weekly-local，按项目清单将本地文章表自动归类，根据我提供的整体收集结束时间，整理近七天标题与链接。"

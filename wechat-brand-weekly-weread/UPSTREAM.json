@@ -1,0 +1,43 @@
+{
+  "repository": "https://github.com/jayhigh425/wechat-article-search-skill",
+  "commit": "50efea1a0ebd6a29be6a64e5761a382cf94bbc05",
+  "license": "MIT",
+  "vendoredFiles": {
+    "scripts/vendor/wechat_official.py": "d6494fb5eeb3b93b32a6c5923cec08c6a93ec31e792f4d64387bc0bb369b7888"
+  },
+  "usage": "Reuse browser/CDP/login/link helpers; do not invoke upstream collect_candidates or CLI. Weekly search reads rendered DOM and does not monitor XHR responses.",
+  "status": "rc4_macos_five_project_pilot_complete",
+  "historicalValidation": {
+    "date": "2026-11-25",
+    "platform": "macOS",
+    "visiblePilots": {
+      "firstFiveArticleRows": 44,
+      "sixToTenArticleRows": 27
+    },
+    "background": {
+      "defaultMode": "headless",
+      "projects": 1,
+      "scannedCandidates": 187,
+      "checkedCandidates": 15,
+      "articleRows": 12,
+      "realBrowserReportedHeadlessChrome": true,
+      "signedOutStopsWithoutVisibleFallback": true,
+      "unitTestsPassed": 8
+    },
+    "windowsVerified": false,
+    "wholeListVerified": false,
+    "realCaptchaFlowVerified": false
+  },
+  "rc4Pilot": {
+    "date": "2026-12-15",
+    "platform": "macOS",
+    "browserMode": "headless",
+    "projects": 5,
+    "completedSearches": 5,
+    "articleRows": 16,
+    "boundaryRows": 3,
+    "latestSortVerified": false,
+    "windowsVerified": false,
+    "fullRegressionRun": false
+  }
+}

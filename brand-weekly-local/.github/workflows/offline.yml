@@ -1,0 +1,36 @@
+name: Local report checks
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  offline:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [windows-latest, macos-latest]
+        python: ['3.11', '3.12']
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python }}
+      - name: Install isolated dependencies on Windows
+        if: runner.os == 'Windows'
+        shell: pwsh
+        run: |
+          $env:PYTHON = (Get-Command python).Source
+          .\scripts\setup.ps1
+          .\scripts\weekly.ps1 doctor
+          .\.venv\Scripts\python.exe -B -m unittest discover -s tests -v
+      - name: Install isolated dependencies on macOS
+        if: runner.os == 'macOS'
+        shell: bash
+        run: |
+          PYTHON="$(command -v python)" sh scripts/setup.sh
+          sh scripts/weekly.sh doctor
+          .venv/bin/python -B -m unittest discover -s tests -v

@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="940" height="564" viewBox="0 0 940 564" role="img" aria-labelledby="title desc">
+  <title id="title">文章表与自动归类后的周讯示意</title>
+  <desc id="desc">四条虚构输入中，农博会的文章出现在两个项目下，订单增长新闻得到保留，广告和未匹配文章未收录。正式表尾包含整体收集结束时间。</desc>
+  <rect width="940" height="564" fill="#F3F6FA" rx="16"/>
+  <g font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="16" fill="#183650">
+    <text x="28" y="37" font-size="21" font-weight="bold">文章表</text>
+    <text x="912" y="36" text-anchor="end" fill="#455D73">虚构示例 · 已省略部分页尾说明</text>
+    <rect x="28" y="54" width="884" height="160" rx="6" fill="white"/>
+    <path fill="#294F73" d="M28 54H912V86H28Z"/>
+    <g fill="white" font-weight="bold"><text x="44" y="76">标题</text><text x="550" y="76">发布日期</text><text x="728" y="76">原文链接</text></g>
+    <g stroke="#DFE7EF"><path d="M28 118H912M28 150H912M28 182H912M534 86V214M712 86V214"/></g>
+    <text x="44" y="108">示例春茶与示例香梨亮相农博会</text>
+    <text x="44" y="140">示例春茶线上下单量同比增长30%</text>
+    <text x="44" y="172">示例蜂蜜立即下单，限时优惠</text>
+    <text x="44" y="204">各地特色产业交流会</text>
+    <text x="550" y="108">2025-05-13</text><text x="550" y="140">2025-05-12</text>
+    <text x="550" y="172">2025-05-13</text><text x="550" y="204">2025-05-11</text>
+    <g fill="#1C5E98"><text x="728" y="108">…/expo</text><text x="728" y="140">…/growth</text>
+      <text x="728" y="172">…/sale</text><text x="728" y="204">…/unmatched</text></g>
+    <text x="28" y="253" font-size="21" font-weight="bold">分组后的周讯</text>
+    <text x="912" y="252" text-anchor="end" fill="#286650">3 个项目 · 2 篇文章 · 3 条分组记录</text>
+    <rect x="28" y="269" width="884" height="270" rx="6" fill="white"/>
+    <path fill="#294F73" d="M28 269H912V299H28Z"/>
+    <g fill="white" font-weight="bold"><text x="44" y="290">文章标题</text><text x="550" y="290">链接</text></g>
+    <path fill="#E1ECF5" d="M28 299H912V329H28Z M28 389H912V419H28Z M28 449H912V479H28Z"/>
+    <g font-weight="bold"><text x="44" y="320">示例春茶</text><text x="44" y="410">示例香梨</text><text x="44" y="470">示例蜂蜜</text></g>
+    <text x="44" y="350">示例春茶与示例香梨亮相农博会</text>
+    <text x="44" y="380">示例春茶线上下单量同比增长30%</text>
+    <text x="44" y="440">示例春茶与示例香梨亮相农博会</text>
+    <g fill="#1C5E98" text-decoration="underline"><text x="550" y="350">https://example.invalid/articles/expo</text>
+      <text x="550" y="380">https://example.invalid/articles/growth</text><text x="550" y="440">https://example.invalid/articles/expo</text></g>
+    <path fill="#FFF8E8" d="M28 479H912V509H28Z"/>
+    <text x="44" y="500" fill="#794C1A">近7天有记录，按标题和广告规则筛选后无保留文章。</text>
+    <text x="44" y="530">本次收集结束时间（北京时间）</text><text x="550" y="530">2025-05-14 18:00:00（UTC+08:00）</text>
+  </g>
+</svg>
